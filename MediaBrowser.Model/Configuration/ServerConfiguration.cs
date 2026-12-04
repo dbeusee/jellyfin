@@ -210,6 +210,12 @@ public class ServerConfiguration : BaseApplicationConfiguration
 
     public bool DisplaySpecialsWithinSeasons { get; set; } = true;
 
+    /// <summary>
+    /// Gets or sets a value indicating whether series detail pages show all available episodes by default.
+    /// Users may override this value in their display preferences.
+    /// </summary>
+    public bool EnableAllEpisodesInSeries { get; set; } = false;
+
     public string[] CodecsUsed { get; set; } = Array.Empty<string>();
 
     public RepositoryInfo[] PluginRepositories { get; set; } = Array.Empty<RepositoryInfo>();
